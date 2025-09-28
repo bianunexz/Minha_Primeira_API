@@ -1,0 +1,294 @@
+﻿Universidade;Estado;Posição;"Pública ou Privada";"Posição em avaliação do Mercado";"Nota em avaliação do Mercado";"Posição em qualidade de ensino";"Nota em qualidade de ensino";"Posição em Professores com doutorado e mestrado";"Nota em Professores com doutorado e mestrado";"Posição Nota dos concluintes";"Nota dos concluintes";"Posição em Tempo de Dedicação dos Professores";"Nota em Tempo de Dedicação dos Professores";"Posição em avaliação dos docentes";"Nota em avaliação dos docentes"
+"Universidade de São Paulo";SP;1;Estadual;1;36;2;63.13;4;7.92;30;7.21;1;8;1;40
+"Universidade Federal de Santa Catarina";SC;2;Federal;6;34.94;1;63.16;7;7.84;3;7.95;1;8;2;39.37
+"Universidade Federal de Minas Gerais";MG;3;Federal;6;34.94;4;61.89;3;7.95;7;7.84;1;8;4;38.1
+"Universidade Federal do Rio Grande do Sul";RS;4;Federal;6;34.94;5;61.77;13;7.67;1;8;1;8;4;38.1
+"Universidade Federal do Rio de Janeiro";RJ;5;Federal;21;31.77;3;62.41;25;7.34;12;7.7;1;8;2;39.37
+"Universidade Federal da Bahia";BA;6;Federal;21;31.77;7;60.65;41;6.9;14;7.65;1;8;4;38.1
+"Pontifícia Universidade Católica de São Paulo";SP;7;Privada;6;34.94;8;57.39;47;6.74;33;7.13;95;5.42;4;38.1
+"Universidade de Brasília";DF;7;Federal;6;34.94;8;57.39;22;7.43;13;7.67;1;8;10;34.29
+"Universidade Estadual Paulista Júlio de Mesquita Filho";SP;9;Estadual;21;31.77;8;57.39;5;7.89;30;7.21;1;8;10;34.29
+"Pontifícia Universidade Católica do Rio Grande do Sul";RS;10;Privada;3;35.58;14;50.68;53;6.58;93;5.49;135;4.32;10;34.29
+"Faculdade Cásper Líbero";SP;11;Privada;1;36;18;50.04;85;5.7;92;5.52;251-300;0.72;4;38.1
+"Universidade Federal de Goiás";GO;12;Federal;6;34.94;14;50.68;63;6.3;8;7.81;1;8;19;28.57
+"Universidade Federal do Paraná";PR;13;Federal;6;34.94;19;49.98;6;7.86;5;7.89;86;5.66;19;28.57
+"Universidade Presbiteriana Mackenzie";SP;14;Privada;3;35.58;22;48.09;67;6.19;150;3.93;158;3.68;10;34.29
+"Universidade Federal de Uberlândia";MG;15;Federal;21;31.77;12;51.59;27;7.29;11;7.73;1;8;19;28.57
+"Universidade Federal Fluminense";RJ;16;Federal;69;21.6;6;61.44;16;7.59;10;7.75;1;8;4;38.1
+"Universidade do Vale do Rio dos Sinos";RS;17;Privada;6;34.94;24;47.36;32;7.15;45;6.8;116;4.84;19;28.57
+"Escola Superior de Propaganda e Marketing";SP;18;Privada;3;35.58;26;46.46;87;5.64;99;5.32;201-250;1.21;10;34.29
+"Universidade Federal do Ceará";CE;19;Federal;21;31.77;20;49.97;88;5.62;9;7.78;1;8;19;28.57
+"Universidade Estadual de Londrina";PR;20;Estadual;21;31.77;21;49.29;54;6.55;68;6.17;1;8;19;28.57
+"Universidade Federal de Mato Grosso do Sul";MS;21;Federal;21;31.77;23;48.05;9;7.78;74;6.01;85;5.69;19;28.57
+"Centro Universitário Armando Alvares Penteado";SP;22;Privada;6;34.94;30;43.7;143;4.11;112;4.97;251-300;0.33;10;34.29
+"Universidade Estadual de Campinas";SP;23;Estadual;69;21.6;11;56.98;20;7.48;30;7.21;1;8;10;34.29
+"Pontifícia Universidade Católica de Minas Gerais";MG;24;Privada;6;34.94;31;43.21;102;5.23;72;6.06;170;3.35;19;28.57
+"Pontifícia Universidade Católica do Rio de Janeiro";RJ;25;Privada;21;31.77;28;45.29;127;4.55;66;6.23;251-300;0.22;10;34.29
+"Escola Superior de Propaganda e Marketing de Porto Alegre";RS;25;Privada;21;31.77;28;45.29;68;6.16;27;7.29;173;3.27;19;28.57
+"Pontifícia Universidade Católica do Paraná";PR;27;Privada;6;34.94;34;41.73;166;3.48;28;7.26;201-250;2.42;19;28.57
+"Escola Superior de Propaganda e Marketing do Rio de Janeiro";RJ;28;Privada;21;31.77;32;42.96;91;5.53;52;6.61;201-250;2.25;19;28.57
+"Universidade do Vale do Itajaí";SC;29;Privada;21;31.77;33;42.46;180;3.1;67;6.2;125;4.59;19;28.57
+"Universidade Federal de Pernambuco";PE;30;Federal;6;34.94;37;37.96;35;7.07;37;7.02;1;8;39;15.87
+"Universidade Federal de Santa Maria";RS;31;Federal;69;21.6;17;50.31;8;7.81;77;5.93;1;8;19;28.57
+"Universidade Metodista de São Paulo";SP;32;Privada;21;31.77;35;39.98;167;3.45;106;5.13;189;2.83;19;28.57
+"Universidade Federal do Pará";PA;33;Federal;21;31.77;36;38.56;15;7.62;35;7.07;1;8;39;15.87
+"Universidade Nove de Julho";SP;34;Privada;21;31.77;39;37.81;133;4.38;201-250;1.23;160;3.63;19;28.57
+"Universidade Federal de Juiz de Fora";MG;35;Federal;21;31.77;41;37.49;39;6.96;50;6.66;1;8;39;15.87
+"Pontifícia Universidade Católica de Campinas";SP;36;Privada;69;21.6;25;46.99;100;5.29;78;5.9;201-250;1.51;10;34.29
+"Faculdades Integradas Hélio Alonso";RJ;37;Privada;21;31.77;44;36.39;201-250;2.19;158;3.71;201-250;1.92;19;28.57
+"Universidade do Estado do Rio de Janeiro";RJ;38;Estadual;69;21.6;27;46.36;62;6.33;21;7.45;146;4.01;19;28.57
+"Centro Universitário Belas Artes de São Paulo";SP;39;Privada;21;31.77;48;30.36;94;5.45;151;3.9;105;5.14;39;15.87
+"Centro Universitário Faesa";ES;40;Privada;21;31.77;49;30.03;201-250;1.48;36;7.04;87;5.64;39;15.87
+"Universidade Federal do Rio Grande do Norte";RN;41;Federal;69;21.6;38;37.82;29;7.23;48;6.72;1;8;39;15.87
+"Universidade Federal do Cariri";CE;42;Federal;69;21.6;40;37.6;60;6.38;25;7.35;1;8;39;15.87
+"Universidade Santa Cecília";SP;43;Privada;69;21.6;42;37.29;153;3.84;251-300;1.17;157;3.71;19;28.57
+"Universidade Anhembi Morumbi";SP;44;Privada;6;34.94;60;23.89;170;3.37;188;2.89;201-250;1.76;39;15.87
+"Universidade de Fortaleza";CE;45;Privada;21;31.77;54;26.61;186;2.93;156;3.77;145;4.04;39;15.87
+"Universidade Cesumar";PR;46;Privada;21;31.77;56;26.36;120;4.74;201-250;2.51;174;3.24;39;15.87
+"Universidade Estadual de Maringá";PR;47;Estadual;69;21.6;45;36.15;70;6.11;68;6.17;1;8;39;15.87
+"Universidade Federal do Amazonas";AM;48;Federal;69;21.6;46;34.54;73;6.03;124;4.64;1;8;39;15.87
+"Universidade Federal da Paraíba";PB;49;Federal;21;31.77;64;22.66;36;7.04;15;7.62;1;8;;
+"Universidade Federal do Espírito Santo";ES;50;Federal;21;31.77;66;22.42;38;6.99;22;7.43;1;8;;
+"Universidade Federal de Sergipe";SE;51;Federal;21;31.77;69;21.65;48;6.71;40;6.94;1;8;;
+"Universidade Federal de Mato Grosso";MT;52;Federal;21;31.77;71;21.19;34;7.1;71;6.09;1;8;;
+"Universidade Federal de Pelotas";RS;53;Federal;21;31.77;72;21.04;71;6.08;39;6.96;1;8;;
+"Universidade Federal do Maranhão";MA;54;Federal;21;31.77;81;19.35;40;6.93;132;4.42;1;8;;
+"Universidade Federal de Roraima";RR;55;Federal;21;31.77;82;19.19;42;6.88;136;4.31;1;8;;
+"Universidade Estadual de Ponta Grossa";PR;56;Estadual;;;13;50.74;31;7.18;38;6.99;1;8;19;28.57
+"Universidade Federal de São João Del Rei";MG;57;Federal;;;16;50.33;23;7.4;61;6.36;1;8;19;28.57
+"Universidade Pitágoras Unopar Anhanguera";PR;58;Privada;21;31.77;91;17.83;50;6.66;49;6.69;129;4.48;;
+"Centro Universitário Ibmec";RJ;59;Privada;69;21.6;51;27.73;17;7.56;200;2.57;201-250;1.73;39;15.87
+"Universidade de Santa Cruz do Sul";RS;60;Privada;21;31.77;94;17.31;51;6.63;56;6.5;140;4.18;;
+"Universidade do Oeste Paulista";SP;61;Privada;21;31.77;101;16.68;103;5.21;65;6.25;102;5.22;;
+"Universidade Positivo";PR;62;Privada;21;31.77;102;16.65;138;4.25;24;7.37;109;5.03;;
+"Universidade Veiga de Almeida";RJ;63;Privada;21;31.77;104;16.43;104;5.18;23;7.4;152;3.85;;
+"Universidade de Taubaté";SP;64;Municipal;69;21.6;57;26.05;163;3.56;251-300;1.12;92;5.5;39;15.87
+"Centro Universitário Álvares Penteado";SP;65;Privada;69;21.6;58;25.55;49;6.69;251-300;0.46;200;2.53;39;15.87
+"Universidade de Passo Fundo";RS;66;Privada;21;31.77;110;15.37;126;4.58;59;6.42;133;4.37;;
+"Centro Universitário de Brasília";DF;67;Privada;6;34.94;159;12.07;81;5.81;94;5.46;251-300;0.8;;
+"Universidade Feevale";RS;68;Privada;21;31.77;113;15.19;93;5.48;46;6.77;185;2.94;;
+"Universidade Fumec";MG;69;Privada;69;21.6;59;24.84;201-250;1.75;78;5.9;201-250;1.32;39;15.87
+"Centro Universitário Una";MG;70;Privada;21;31.77;121;14.29;148;3.97;55;6.53;154;3.79;;
+"Universidade Tuiuti do Paraná";PR;71;Privada;21;31.77;122;14.25;117;4.82;115;4.89;127;4.54;;
+"Universidade Católica de Pernambuco";PE;72;Privada;6;34.94;186;10.85;80;5.84;180;3.11;201-250;1.9;;
+"Centro Universitário Favip Wyden";PE;73;Privada;21;31.77;140;13.18;89;5.59;144;4.1;165;3.49;;
+"Universidade Federal de Viçosa";MG;74;Federal;69;21.6;62;23.26;12;7.7;17;7.56;1;8;;
+"Universidade Católica de Brasília";DF;75;Privada;21;31.77;144;13.03;55;6.52;201-250;1.64;115;4.87;;
+"Centro Universitário de Belo Horizonte";MG;76;Privada;21;31.77;148;12.88;106;5.12;177;3.2;126;4.56;;
+"Centro Universitário Maurício de Nassau";PE;77;Privada;21;31.77;150;12.84;156;3.75;116;4.86;138;4.23;;
+"Universidade Estácio de Sá";RJ;78;Privada;21;31.77;153;12.63;46;6.77;155;3.8;201-250;2.06;;
+"Universidade Cruzeiro do Sul";SP;79;Privada;69;21.6;65;22.64;199;2.58;191;2.81;201-250;1.38;39;15.87
+"Universidade Federal de Ouro Preto";MG;80;Federal;69;21.6;68;21.95;14;7.64;63;6.31;1;8;;
+"Universidade do Vale do Taquari";RS;81;Privada;21;31.77;174;11.32;128;4.52;201-250;2.02;118;4.78;;
+"Universidade Metodista de Piracicaba";SP;82;Privada;69;21.6;70;21.41;191;2.8;251-300;0.46;201-250;2.28;39;15.87
+"Universidade Estadual de Santa Cruz";BA;83;Estadual;69;21.6;73;21;30;7.21;82;5.79;1;8;;
+"Universidade Federal do Piauí";PI;84;Federal;69;21.6;74;20.82;56;6.49;62;6.33;1;8;;
+"Universidade Federal de Alagoas";AL;85;Federal;69;21.6;75;20.8;76;5.95;43;6.85;1;8;;
+"Universidade Tiradentes";SE;86;Privada;21;31.77;195;9.84;201-250;2.47;169;3.41;148;3.96;;
+"Universidade Vila Velha";ES;87;Privada;21;31.77;199;9.64;201-250;1.67;134;4.37;161;3.6;;
+"Universidade Estadual do Sudoeste da Bahia";BA;88;Estadual;69;21.6;79;19.79;74;6;82;5.79;1;8;;
+"Pontifícia Universidade Católica de Goiás";GO;89;Privada;21;31.77;200;9.59;158;3.7;133;4.4;201-250;1.49;;
+"Universidade do Estado da Bahia";BA;90;Estadual;69;21.6;80;19.63;92;5.51;70;6.12;1;8;;
+"Universidade Paulista";SP;90;Privada;21;31.77;201-250;9.46;201-250;1.4;161;3.63;131;4.43;;
+"Centro Universitário Brasileiro";PE;92;Privada;69;21.6;83;19.14;1;8;179;3.14;1;8;;
+"Centro Universitário do Instituto de Educação Superior de Brasília";DF;93;Privada;21;31.77;201-250;8.41;201-250;2.08;140;4.21;201-250;2.12;;
+"Universidade Federal do Acre";AC;94;Federal;69;21.6;86;18.56;96;5.4;105;5.16;1;8;;
+"Universidade do Estado do Rio Grande do Norte";RN;95;Estadual;69;21.6;87;18.37;122;4.69;86;5.68;1;8;;
+"Universidade Franciscana";RS;96;Privada;69;21.6;88;18.01;110;5.01;111;5;1;8;;
+"Universidade Católica de Santos";SP;97;Privada;69;21.6;89;17.91;64;6.27;73;6.03;88;5.61;;
+"Faculdade Estácio de Florianópolis";SC;98;Privada;21;31.77;201-250;7.54;157;3.73;201-250;1.78;201-250;2.03;;
+"Universidade Federal do Recôncavo da Bahia";BA;99;Federal;69;21.6;93;17.52;66;6.22;173;3.3;1;8;;
+"Universidade de Ribeirão Preto";SP;100;Privada;69;21.6;96;17.26;112;4.96;26;7.32;111;4.98;;
+"Universidade do Estado de Minas Gerais";MG;101;Estadual;69;21.6;98;17.16;151;3.89;101;5.27;1;8;;
+"Centro Universitário de Volta Redonda";RJ;102;Privada;69;21.6;99;17.09;77;5.92;178;3.17;1;8;;
+"Fundação Universidade Federal de Rondônia";RO;103;Federal;69;21.6;100;17.03;97;5.37;160;3.66;1;8;;
+"Universidade Estadual do Piauí";PI;104;Estadual;69;21.6;103;16.65;134;4.36;137;4.29;1;8;;
+"Centro Universitário Estácio Juiz de Fora";MG;105;Privada;69;21.6;108;15.51;58;6.44;88;5.63;167;3.44;;
+"Centro Universitário Anhanguera de São Paulo";SP;106;Privada;69;21.6;111;15.27;95;5.43;107;5.11;120;4.73;;
+"Faculdade Anísio Teixeira de Feira de Santana";BA;107;Privada;69;21.6;112;15.19;251-300;0.55;51;6.64;1;8;;
+"Universidade Católica Dom Bosco";MS;108;Privada;69;21.6;115;14.96;107;5.1;201-250;1.86;1;8;;
+"Centro Universitário Jorge Amado";BA;109;Privada;69;21.6;116;14.9;72;6.06;80;5.84;183;3;;
+"Fundação Universidade Federal do Tocantins";TO;110;Federal;;;43;36.45;10;7.75;117;4.83;1;8;39;15.87
+"Centro Universitário Sete de Setembro";CE;111;Privada;69;21.6;117;14.73;131;4.44;76;5.95;134;4.34;;
+"Universidade de Franca";SP;112;Privada;69;21.6;123;14.24;123;4.66;41;6.91;195;2.67;;
+"Universidade São Judas Tadeu";SP;113;Privada;69;21.6;127;14.06;109;5.04;163;3.58;94;5.44;;
+"Universidade Luterana do Brasil";RS;114;Privada;69;21.6;130;13.97;171;3.34;97;5.38;101;5.25;;
+"Universidade Comunitária da Região de Chapecó";SC;115;Privada;69;21.6;133;13.89;183;3.01;89;5.6;100;5.28;;
+"Universidade Alto Vale do Rio do Peixe";SC;116;Privada;69;21.6;134;13.86;144;4.08;201-250;1.78;1;8;;
+"Centro Universitário Zarns";BA;117;Privada;69;21.6;139;13.2;141;4.16;251-300;1.04;1;8;;
+"Centro Universitário Dinâmica das Cataratas";PR;118;Privada;69;21.6;141;13.17;201-250;1.92;175;3.25;1;8;;
+"Universidade Anhanguera";MS;119;Privada;69;21.6;143;13.05;65;6.25;199;2.59;139;4.21;;
+"Centro Universitário Internacional";PR;120;Privada;69;21.6;147;12.91;98;5.34;201-250;2.51;108;5.06;;
+"Centro Universitário da Serra Gaúcha";RS;121;Privada;69;21.6;149;12.86;136;4.3;34;7.1;201-250;1.46;;
+"Faculdade Anhanguera de Belo Horizonte";MG;122;Privada;69;21.6;155;12.34;33;7.12;251-300;0.6;124;4.62;;
+"Centro Universitário Aeso - Barros Melo";PE;123;Privada;69;21.6;156;12.24;195;2.69;29;7.24;201-250;2.31;;
+"Centro Universitário Assis Gurgacz";PR;124;Privada;69;21.6;157;12.21;251-300;0.66;58;6.44;106;5.11;;
+"Centro Universitário Maurício de Nassau de João Pessoa";PB;125;Privada;69;21.6;162;11.98;155;3.78;170;3.39;117;4.81;;
+"Centro Universitário Barão de Mauá";SP;126;Privada;69;21.6;163;11.95;150;3.92;129;4.51;164;3.52;;
+"Centro Universitário Sagrado Coração";SP;127;Privada;69;21.6;164;11.9;116;4.85;185;2.98;144;4.07;;
+"Universidade Regional do Noroeste do Estado do Rio Grande do Sul";RS;128;Privada;69;21.6;167;11.68;154;3.81;167;3.47;132;4.4;;
+"Centro Universitário Ceuni";AM;129;Privada;69;21.6;170;11.59;139;4.22;195;2.7;122;4.67;;
+"Universidade de Cuiabá";MT;130;Privada;69;21.6;171;11.52;57;6.47;251-300;0.79;137;4.26;;
+"Universidade de Caxias do Sul";RS;131;Privada;69;21.6;173;11.39;121;4.71;146;4.04;196;2.64;;
+"Centro Universitário Adventista de São Paulo";SP;132;Privada;69;21.6;177;11.14;200;2.55;84;5.73;188;2.86;;
+"Faculdade Estácio de Sá de Vitória";ES;132;Privada;69;21.6;177;11.14;198;2.6;87;5.65;187;2.89;;
+"Centro Universitário de Pato Branco";PR;134;Privada;69;21.6;179;11.13;251-300;0.49;4;7.92;193;2.72;;
+"Centro Universitário das Faculdades Associadas de Ensino";SP;135;Municipal;69;21.6;180;11.04;175;3.23;165;3.52;136;4.29;;
+"Centro Universitário Estácio da Bahia";BA;136;Privada;69;21.6;183;10.92;84;5.73;251-300;1.04;141;4.15;;
+"Universidade de Sorocaba";SP;137;Privada;69;21.6;185;10.86;129;4.49;85;5.71;251-300;0.66;;
+"Faculdade Esamc Campinas";SP;138;Privada;69;21.6;191;10.45;251-300;0.77;47;6.74;185;2.94;;
+"Universidade Regional de Blumenau";SC;139;Municipal;;;47;32.04;75;5.97;6;7.86;201-250;2.34;39;15.87
+"Universidade da Amazônia";PA;139;Privada;69;21.6;192;10.44;201-250;2.33;119;4.78;171;3.33;;
+"Universidade do Sul de Santa Catarina";SC;141;Privada;69;21.6;198;9.67;168;3.43;123;4.67;201-250;1.57;;
+"Faculdade Esamc Sorocaba";SP;142;Privada;69;21.6;201-250;9.04;251-300;0.93;131;4.45;159;3.66;;
+"Centro Universitário Estácio do Ceará";CE;143;Privada;69;21.6;201-250;8.97;187;2.9;139;4.23;201-250;1.84;;
+"Centro Universitário Estácio de Ribeirão Preto";SP;144;Privada;69;21.6;201-250;8.84;251-300;0.38;251-300;0.46;1;8;;
+"Universidade de Mogi das Cruzes";SP;145;Privada;69;21.6;201-250;8.79;201-250;1.59;157;3.74;166;3.46;;
+"Universidade Vale do Rio Doce";MG;146;Privada;69;21.6;201-250;8.7;201-250;2.11;98;5.35;201-250;1.24;;
+"Centro Universitário das Américas";SP;146;Privada;69;21.6;201-250;8.7;132;4.41;176;3.22;251-300;1.07;;
+"Universidade Potiguar";RN;148;Privada;69;21.6;201-250;8.61;193;2.74;201-250;1.2;122;4.67;;
+"Universidade Ceuma";MA;149;Privada;69;21.6;201-250;8.56;201-250;1.89;201-250;1.34;98;5.33;;
+"Centro Universitário Nossa Senhora do Patrocínio";SP;150;Privada;69;21.6;201-250;8.49;177;3.18;152;3.88;201-250;1.43;;
+"Centro Universitário Anhanguera Pitágoras Unopar de Niterói";RJ;151;Privada;;;50;29.91;79;5.86;181;3.09;107;5.09;39;15.87
+"Faculdade Martha Falcão Wyden";AM;152;Privada;69;21.6;201-250;8.22;130;4.47;198;2.62;251-300;1.13;;
+"Faculdade Esamc Santos";SP;153;Privada;69;21.6;201-250;8.08;251-300;0.25;118;4.81;182;3.02;;
+"Universidade Salvador";BA;154;Privada;69;21.6;201-250;8.02;201-250;1.29;121;4.72;201-250;2.01;;
+"Universidade do Vale do Paraíba";SP;155;Privada;69;21.6;201-250;7.91;201-250;1.62;100;5.3;251-300;0.99;;
+"Universidade de Uberaba";MG;156;Privada;69;21.6;201-250;7.52;201-250;2.22;251-300;0.6;121;4.7;;
+"Universidade do Planalto Catarinense";SC;157;Privada;69;21.6;201-250;7.34;201-250;1.78;184;3;199;2.56;;
+"Fiam-faam - Centro Universitário";SP;158;Privada;69;21.6;201-250;7.23;201-250;2.52;183;3.03;201-250;1.68;;
+"Faculdade Maringá";PR;159;Privada;69;21.6;201-250;7.06;251-300;0.82;103;5.22;251-300;1.02;;
+"Faculdade Esamc Uberlândia";MG;160;Privada;69;21.6;201-250;6.81;251-300;0.36;196;2.68;155;3.77;;
+"Centro Universitário Teresa D'ávila";SP;161;Privada;69;21.6;201-250;6.46;201-250;1.26;114;4.92;251-300;0.28;;
+"Centro Universitário Academia";MG;162;Privada;69;21.6;251-300;6.28;251-300;0.9;128;4.53;251-300;0.85;;
+"Faculdade Estácio de Belém";PA;163;Privada;69;21.6;251-300;6;191;2.8;201-250;2.24;251-300;0.96;;
+"Centro Universitário Estácio de São Luís";MA;164;Privada;69;21.6;251-300;5.83;201-250;1.75;201-250;2.13;201-250;1.95;;
+"Faculdade Estácio de Teresina";PI;165;Privada;69;21.6;251-300;5.64;164;3.53;201-250;1.28;251-300;0.83;;
+"Faculdade Paulus de Tecnologia e Comunicação";SP;166;Privada;;;52;27.17;152;3.86;44;6.83;251-300;0.61;39;15.87
+"Centro Universitário Ritter dos Reis";RS;167;Privada;;;53;27.05;149;3.95;141;4.18;181;3.05;39;15.87
+"Centro Universitário Univel";PR;168;Privada;69;21.6;251-300;5.2;251-300;0.99;201-250;2.51;201-250;1.7;;
+"Centro Universitário Estácio de Santa Catarina";SC;169;Privada;69;21.6;251-300;5.15;185;2.96;201-250;1.78;251-300;0.41;;
+"Faculdade Estácio do Pará";PA;170;Privada;;;55;26.6;181;3.07;90;5.57;201-250;2.09;39;15.87
+"Centro Universitário Alves Faria";GO;171;Privada;69;21.6;251-300;3.97;251-300;0.69;187;2.92;251-300;0.36;;
+"Instituto Esperança de Ensino Superior";PA;172;Privada;69;21.6;251-300;3.86;251-300;0.33;201-250;2.24;201-250;1.29;;
+"Centro Universitário Estácio de Belo Horizonte";MG;173;Privada;69;21.6;251-300;3.65;201-250;2.47;251-300;0.6;251-300;0.58;;
+"Centro Universitário Salesiano de São Paulo";SP;174;Privada;69;21.6;251-300;3.64;193;2.74;251-300;0.46;251-300;0.44;;
+"Centro Universitário de Barra Mansa";RJ;175;Privada;69;21.6;251-300;2.93;251-300;1.1;251-300;1.09;251-300;0.74;;
+"Faculdade de Estudos Avançados do Pará";PA;176;Privada;;;61;23.84;182;3.04;201-250;2.24;194;2.69;39;15.87
+"Universidade Federal de Campina Grande";PB;177;Federal;;;63;23.07;21;7.45;15;7.62;1;8;;
+"Centro Universitário Braz Cubas";SP;178;Privada;69;21.6;251-300;0.9;251-300;0.14;251-300;0.46;251-300;0.3;;
+"Universidade Estadual do Centro Oeste";PR;179;Estadual;;;67;22.08;52;6.6;20;7.48;1;8;;
+"Fundação Universidade Federal do Pampa";RS;180;Federal;;;76;20.67;28;7.26;96;5.41;1;8;;
+"Universidade Federal do Sul e Sudeste do Pará";PA;181;Federal;;;77;20.26;1;8;138;4.26;1;8;;
+"Universidade Federal Rural do Rio de Janeiro";RJ;182;Federal;;;78;19.93;43;6.85;108;5.08;1;8;;
+"Centro Universitário Facvest";SC;183;Privada;;;84;18.94;83;5.75;104;5.19;1;8;;
+"Universidade Federal do Sul da Bahia";BA;184;Federal;;;85;18.67;24;7.37;173;3.3;1;8;;
+"Universidade Federal do Amapá";AP;185;Federal;;;90;17.88;78;5.89;148;3.99;1;8;;
+"Centro Universitário Uniftc";BA;186;Privada;;;92;17.68;90;5.56;143;4.12;1;8;;
+"Centro Universitário Sociesc";SC;187;Privada;;;95;17.27;137;4.27;2;7.97;109;5.03;;
+"Universidade do Grande Rio Professor José de Souza Herdy";RJ;188;Privada;;;97;17.24;124;4.63;125;4.61;1;8;;
+"Centro Universitário Unicarioca";RJ;189;Privada;;;105;16.42;26;7.32;164;3.55;90;5.55;;
+"Universidade Estadual da Paraíba";PB;190;Estadual;;;106;15.69;161;3.62;145;4.07;1;8;;
+"Faculdades Integradas de Três Lagoas";MS;191;Privada;;;107;15.65;160;3.64;147;4.01;1;8;;
+"Centro Universitário FBV Wyden";PE;192;Privada;;;109;15.48;11;7.73;162;3.6;141;4.15;;
+"Faculdade Promove de Minas Gerais";MG;193;Privada;;;114;15.14;86;5.67;201-250;1.47;1;8;;
+"Centro Universitário de União da Vitória";PR;194;Municipal;;;118;14.72;201-250;1.7;110;5.02;1;8;;
+"Faculdade Anhanguera de Brasília";DF;195;Privada;;;119;14.56;18;7.53;201-250;1.64;96;5.39;;
+"Centro Universitário de Rio Preto";SP;196;Privada;;;120;14.55;251-300;0.08;57;6.47;1;8;;
+"Universidade do Estado de Mato Grosso";MT;197;Estadual;;;124;14.23;201-250;1.51;121;4.72;1;8;;
+"União das Faculdades dos Grandes Lagos";SP;198;Privada;;;125;14.21;201-250;2.06;142;4.15;1;8;;
+"Centro Universitário Inta";CE;199;Privada;;;126;14.14;145;4.06;201-250;2.08;1;8;;
+"Instituto Superior e Centro Educacional Luterano";SC;200;Privada;;;128;14.01;113;4.93;42;6.88;201-250;2.2;;
+"Faculdade Anhanguera Unime de Salvador";BA;200;Privada;;;128;14.01;44;6.82;201-250;2.27;113;4.92;;
+"Faculdade Anhanguera de Divinópolis";MG;201;Privada;;;136;13.38;69;6.14;192;2.79;130;4.45;;
+"Centro Universitário do Distrito Federal";DF;201;Privada;;;158;12.1;108;5.07;201-250;1.64;96;5.39;;
+"Faculdade Hélio Rocha";BA;201;Privada;;;201-250;9.53;251-300;0.49;251-300;1.04;1;8;;
+"Centro Universitário União das Américas Descomplica";PR;201;Privada;;;146;12.92;201-250;2.41;201-250;2.51;1;8;;
+"Centro Universitário Campo Limpo Paulista";SP;201;Privada;;;201-250;7.66;251-300;0.52;91;5.54;201-250;1.6;;
+"Centro Universitário Autônomo do Brasil";PR;201;Privada;;;168;11.67;82;5.78;201-250;2.51;169;3.38;;
+"Faculdade Internacional da Paraíba";PB;201;Privada;;;201-250;7.71;201-250;1.21;170;3.39;179;3.11;;
+"Centro Universitário Sociesc de Blumenau";SC;201;Privada;;;201-250;7.8;251-300;1.07;201-250;1.78;112;4.95;;
+"Centro Universitário Unibras do Sudoeste Goiano";GO;201;Privada;;;201-250;9.53;201-250;2.14;201-250;1.86;91;5.53;;
+"Centro Universitário de Patos de Minas";MG;201;Privada;;;142;13.08;201-250;2.49;19;7.51;180;3.08;;
+"Universidade Universus Veritas Guarulhos";SP;201;Privada;;;201-250;8.19;201-250;1.97;197;2.65;162;3.57;;
+"Centro Universitário Fluminense";RJ;201;Privada;;;194;10.28;251-300;1.01;159;3.69;89;5.58;;
+"Centro Universitário de Tecnologia de Curitiba";PR;201;Privada;;;201-250;7.72;189;2.85;154;3.82;251-300;1.05;;
+"Centro Universitário de Ensino, Ciência e Tecnologia do Paraná";PR;201;Privada;;;154;12.58;125;4.6;201-250;2.51;93;5.47;;
+"Universidade Santo Amaro";SP;201;Privada;;;197;9.8;146;4.03;251-300;0.46;99;5.31;;
+"Faculdade Evoluir";CE;201;Privada;;;188;10.68;251-300;0.6;201-250;2.08;1;8;;
+"Centro Universitário Estácio de São Paulo";SP;201;Privada;;;196;9.83;201-250;1.37;251-300;0.46;1;8;;
+"Universidade Municipal de São Caetano do Sul";SP;201;Municipal;;;175;11.25;119;4.77;75;5.98;251-300;0.5;;
+"Centro Universitário da Região da Campanha";RS;201;Privada;;;166;11.69;251-300;0.74;18;7.54;168;3.41;;
+"Centro Universitário Unicuritiba";PR;201;Privada;;;145;12.94;101;5.26;201-250;2.51;104;5.17;;
+"Centro Universitário Una de Contagem";MG;201;Privada;;;186;10.85;201-250;2.25;251-300;0.6;1;8;;
+"Faculdade Anhanguera de Itabuna";BA;201;Privada;;;172;11.5;61;6.36;251-300;1.04;143;4.1;;
+"Centro Universitário Unic";MT;201;Privada;;;176;11.19;59;6.41;251-300;0.79;147;3.99;;
+"Centro Universitário Metodista";RS;201;Privada;;;189;10.63;45;6.8;201-250;2.02;201-250;1.81;;
+"FAE Centro Universitário";PR;201;Privada;;;201-250;9.57;177;3.18;201-250;2.51;151;3.88;;
+"Centro Universitário Unirb";BA;201;Privada;;;132;13.92;115;4.88;251-300;1.04;1;8;;
+"Centro Universitário Toledo Wyden";SP;201;Privada;169;0.42;138;13.21;37;7.01;95;5.43;251-300;0.77;;
+"Faculdade JK - Guará";DF;201;Privada;;;152;12.76;179;3.12;201-250;1.64;1;8;;
+"Universidade Católica do Salvador";BA;201;Privada;;;190;10.62;196;2.66;81;5.82;201-250;2.14;;
+"Centro Universitário Estácio de Brasília";DF;201;Privada;;;201-250;7.92;111;4.99;201-250;1.64;201-250;1.29;;
+"Instituto de Educação Superior Raimundo Sá";PI;201;Privada;;;201-250;8.51;251-300;1.15;127;4.56;190;2.8;;
+"Centro Universitário Fanor Wyden";CE;201;Privada;;;201-250;7.86;173;3.29;168;3.44;251-300;1.13;;
+"Centro Universitário de Maceió";AL;201;Privada;;;201-250;8.52;172;3.32;190;2.84;201-250;2.36;;
+"Centro Universitário Ibmr";RJ;201;Privada;;;184;10.9;169;3.4;120;4.75;192;2.75;;
+"Faculdade Dois de Julho";BA;201;Privada;;;182;10.99;201-250;1.95;251-300;1.04;1;8;;
+"Centro Universitário Sant'Anna";SP;201;Privada;;;137;13.36;114;4.9;251-300;0.46;1;8;;
+"Faculdade de Tecnologia de Sinop";MT;201;Privada;;;201-250;9.37;251-300;0.58;251-300;0.79;1;8;;
+"Centro Universitário Católica do Leste de Minas Gerais";MG;201;Privada;;;131;13.96;162;3.59;54;6.55;153;3.82;;
+"Centro Universitário Satc";SC;201;Privada;;;159;12.07;188;2.88;53;6.58;197;2.61;;
+"Faculdades Integradas de Fernandópolis";SP;201;Privada;169;0.42;201-250;9.27;184;2.99;166;3.5;191;2.78;;
+"Centro Universitário Católico Salesiano Auxilium";SP;201;Privada;;;193;10.35;201-250;1.64;251-300;0.71;1;8;;
+"Faculdade Metropolitana de Anápolis";GO;201;Privada;;;201-250;8.86;251-300;1.12;201-250;2.54;103;5.2;;
+"Centro Universitário Fasipe";MT;201;Privada;;;169;11.61;201-250;1.43;64;6.28;150;3.9;;
+"Faculdade Estácio de Sá de Campo Grande";MS;201;Privada;;;181;11.02;19;7.51;201-250;1.86;201-250;1.65;;
+"Centro Universitário Social da Bahia";BA;201;Privada;;;201-250;8.5;135;4.33;251-300;1.04;178;3.13;;
+"Centro Universitário Maurício de Nassau de Campina Grande";PB;201;Privada;;;161;12.04;142;4.14;170;3.39;128;4.51;;
+"Centro Universitário Santa Amélia";PR;201;Privada;;;135;13.83;147;4;113;4.94;114;4.89;;
+"Centro Universitário Unifaat";SP;201;Privada;;;165;11.81;105;5.15;194;2.73;149;3.93;;
+"Centro Universitário Funorte";MG;201;Privada;;;151;12.82;139;4.22;251-300;0.6;1;8;;
+"Cesrei Faculdade";PB;251;Privada;;;251-300;6.04;251-300;0.11;102;5.24;251-300;0.69;;
+"Centro Universitário São Judas Tadeu";SP;251;Privada;;;251-300;6.06;197;2.63;251-300;0.46;184;2.97;;
+"Faculdade Pinheiro Guimarães";RJ;251;Privada;;;251-300;4.29;201-250;1.45;193;2.76;251-300;0.08;;
+"Faculdade Esamc São Paulo";SP;251;Privada;;;251-300;3.24;251-300;0.8;251-300;0.46;201-250;1.98;;
+"Faculdades Integradas Rio Branco";SP;251;Privada;;;251-300;5.09;201-250;2.16;251-300;0.46;201-250;2.47;;
+"Centro Universitário Metrocamp Wyden";SP;251;Privada;;;201-250;6.99;173;3.29;251-300;0.46;174;3.24;;
+"Centro Universitário Vale do Cricaré";ES;251;Privada;;;251-300;5.55;251-300;0.22;134;4.37;251-300;0.96;;
+"Faculdade Estácio Macapá";AP;251;Privada;;;251-300;2.63;201-250;1.56;251-300;0.68;251-300;0.39;;
+"Centro Universitário Joaquim Nabuco de Recife";PE;251;Privada;;;201-250;7.18;118;4.8;201-250;1.42;251-300;0.96;;
+"Centro Universitário Sul-americana";GO;251;Privada;;;251-300;5.55;251-300;1.04;149;3.96;251-300;0.55;;
+"Faculdades Integradas de Taquara";RS;251;Privada;;;201-250;6.32;159;3.67;201-250;2.02;251-300;0.63;;
+"Faculdade da Cidade de Maceió";AL;251;Privada;;;251-300;1.32;251-300;0.06;201-250;1.26;;;;
+"Universidade de Cruz Alta";RS;251;Privada;;;201-250;7.1;176;3.21;201-250;2.02;201-250;1.87;;
+"Faculdade Assis Gurgacz";PR;251;Privada;;;201-250;6.74;251-300;0.16;60;6.39;251-300;0.19;;
+"Instituto Maranhense de Ensino e Cultura";MA;251;Privada;;;201-250;7.39;251-300;0.63;126;4.59;201-250;2.17;;
+"Faculdade Católica Salesiana de Macaé";RJ;251;Privada;;;251-300;3.42;201-250;2.27;251-300;1.09;251-300;0.06;;
+"Universidade Nilton Lins";AM;251;Privada;;;201-250;6.48;251-300;0.03;109;5.05;201-250;1.4;;
+"Centro Universitário de Ciências e Tecnologia do Maranhão";MA;251;Privada;;;251-300;5.95;201-250;1.37;201-250;1.34;174;3.24;;
+"Centro Universitário Fadergs";RS;251;Privada;;;251-300;4.08;201-250;1.89;201-250;2.02;251-300;0.17;;
+"Faculdade São Tomaz de Aquino";BA;251;Privada;;;251-300;1.04;;;251-300;1.04;;;;
+"Centro Universitário dos Guararapes";PE;251;Privada;;;251-300;5.9;201-250;2.03;201-250;1.42;201-250;2.45;;
+"Centro Universitário do Norte";AM;251;Privada;;;201-250;7.35;165;3.51;251-300;0.68;177;3.16;;
+"Centro Universitário Cearense";CE;251;Privada;;;251-300;3.53;251-300;0.44;186;2.95;251-300;0.14;;
+"Centro Universitário Metropolitano de Maringá";PR;251;Privada;;;251-300;4.52;251-300;0.85;201-250;2.51;201-250;1.16;;
+"Faculdade Boas Novas de Ciências Teológicas, Sociais e Biotecnológicas";AM;251;Privada;;;251-300;1.42;251-300;0.71;251-300;0.68;251-300;0.03;;
+"Centro Universitário Araguaia";GO;251;Privada;;;201-250;7.24;201-250;1.84;201-250;2.1;172;3.3;;
+"Centro Universitário Módulo";SP;251;Privada;;;201-250;6.66;99;5.32;251-300;0.46;251-300;0.88;;
+"Faculdade Canção Nova";SP;251;Privada;;;251-300;2.74;201-250;1.81;251-300;0.46;251-300;0.47;;
+"Centro Universitário do Sul de Minas";MG;251;Privada;;;251-300;5.37;251-300;0.88;189;2.87;201-250;1.62;;
+"Centro Universitário Augusto Motta";RJ;251;Privada;;;251-300;6.14;201-250;2.3;201-250;1.45;201-250;2.39;;
+"Universidade Salgado de Oliveira";RJ;251;Privada;;;251-300;5.74;201-250;2.36;251-300;1.15;201-250;2.23;;
+"Instituto Superior de Ciências Aplicadas";SP;251;Privada;;;251-300;1.39;251-300;0.41;251-300;0.46;251-300;0.52;;
+"Faculdade Eduvale de Avaré";SP;251;Privada;;;201-250;7.25;201-250;1.23;130;4.48;201-250;1.54;;
+"Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa de Brasília";DF;251;Privada;;;251-300;4.13;201-250;2.38;201-250;1.64;251-300;0.11;;
+"Centro Universitário da Amazônia";PA;251;Privada;;;251-300;6.27;201-250;1.53;201-250;2.24;201-250;2.5;;
+"Centro Universitário Tabosa de Almeida";PE;251;Privada;;;251-300;6;201-250;2;201-250;1.42;198;2.58;;
+"Universidade Castelo Branco";RJ;251;Privada;;;251-300;5.47;251-300;0.27;153;3.85;201-250;1.35;;
+"Faculdade Paulista de Comunicação";SP;251;Privada;;;251-300;5.38;201-250;1.18;251-300;0.46;156;3.74;;
+"Faculdade Interamericana de Porto Velho";RO;251;Privada;;;251-300;5.17;251-300;0.3;182;3.06;201-250;1.81;;
+"Centro Universitário FG";BA;251;Privada;;;201-250;7.17;201-250;1.37;251-300;1.04;119;4.76;;
+"Faculdade São Francisco de Assis";RS;251;Privada;;;251-300;6.02;190;2.82;201-250;2.02;201-250;1.18;;
+"Faculdade Faccat";SP;251;Privada;;;251-300;0.9;251-300;0.19;251-300;0.46;251-300;0.25;;
+"Universidade de Gurupi";TO;251;Municipal;;;251-300;6.29;251-300;0.96;201-250;1.78;163;3.55;;
